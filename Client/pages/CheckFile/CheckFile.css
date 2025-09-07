@@ -1,0 +1,164 @@
+/* Page wrapper styles aligned with CheckCity */
+.container {
+	min-height: 100vh;
+	width: 100%;
+	margin: 0;
+	padding: 80px 2rem 2rem;
+	text-align: center;
+	background-color: #124170; /* Fallback */
+	background-image: linear-gradient(rgba(25, 52, 80, 0.85), rgba(25, 52, 80, 0.85)),
+		url('https://images.pexels.com/photos/459728/pexels-photo-459728.jpeg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	color: #FFFFFF;
+	font-family: "Nunito", sans-serif;
+}
+
+/* Center main blocks to a wide readable column */
+.container > .header,
+.container > .card,
+.container > .results,
+.container > .error {
+	max-width: 1200px;
+	margin: 0 auto 1.5rem auto;
+}
+
+.card {
+	background: rgba(255, 255, 255, 0.1);
+	padding: 1.5rem 2rem;
+	border-radius: 12px;
+	margin-top: 2rem;
+	backdrop-filter: blur(10px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.input-section {
+	margin-bottom: 1rem;
+}
+
+button {
+	border-radius: 8px;
+	border: 2px solid #67C090;
+	padding: 0.6em 1.2em;
+	font-size: 1.05rem;
+	font-weight: 600;
+	font-family: "Lilita One", sans-serif;
+	background: transparent;
+	color: #FFFFFF;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	margin-left: 10px;
+}
+
+button:hover {
+	background: #67C090;
+	color: #124170;
+}
+
+.stop-button {
+	background-color: #ff4136;
+	border-color: #ff4136;
+}
+
+.results {
+	text-align: left;
+}
+
+.decibel-display {
+	font-size: 1.5rem;
+	margin-bottom: 1rem;
+}
+
+.decibel-display span {
+	font-weight: bold;
+}
+
+.safety-tips li.danger {
+	color: #ff4136;
+}
+
+.safety-tips li.caution {
+	color: #ff851b;
+}
+
+.safety-tips li.safe {
+	color: #2ecc40;
+}
+
+.chart-image {
+	max-width: 100%;
+	height: auto;
+	margin-top: 1rem;
+	border-radius: 8px;
+}
+
+.error {
+	color: #ff4136;
+	border: 1px solid #ff4136;
+}
+
+/* Header typography to match */
+.header h1 {
+	font-family: "Fredoka", sans-serif;
+	font-size: 2.6rem;
+	font-weight: 700;
+	margin: 0 0 0.3rem 0;
+}
+
+.header p {
+	margin: 0 0 1rem 0;
+	opacity: 0.9;
+}
+
+/* Inputs */
+.input-section input[type="file"] {
+	border: 2px dashed rgba(255,255,255,0.35);
+	border-radius: 8px;
+	padding: 0.6rem;
+	color: #fff;
+	background: rgba(255,255,255,0.06);
+}
+
+/* 🔹 Description toggle button */
+.desc-btn {
+	display: block;              /* center under header */
+	margin: 1rem auto 0 auto;    /* horizontal center */
+	border: none !important;
+	background: #67c090 !important;
+	color: #124170 !important;
+	padding: 0.6rem 1.2rem;
+	border-radius: 8px;
+	cursor: pointer;
+	font-weight: bold;
+	font-family: "Lilita One", sans-serif;
+	transition: all 0.3s ease;
+}
+
+.desc-btn:hover {
+	background: #55a97a !important;
+	color: #fff !important;
+}
+
+/* 🔹 Description box (updated for visibility + alignment) */
+.desc-box {
+	margin: 1.5rem auto 0 auto;   /* centers it under header */
+	max-width: 900px;             /* keeps it readable */
+	background: rgba(255, 255, 255, 0.98);
+	color: #222;                  /* dark text for readability */
+	padding: 1.5rem 2rem;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+	text-align: left;
+	font-size: 1rem;
+	line-height: 1.6;
+	border: 2px solid #67C090;    /* highlight so it's visible */
+	animation: fadeIn 0.4s ease-in-out;
+}
+
+/* 🔹 Smooth fade effect */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(-10px); }
+	to { opacity: 1; transform: translateY(0); }
+}

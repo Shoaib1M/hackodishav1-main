@@ -1,0 +1,173 @@
+.about-section {
+  padding: 80px 0 60px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background Images Container */
+.about-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.about-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.about-bg-image.active {
+  opacity: 0.5;
+}
+
+.about-content {
+  position: relative;
+  z-index: 4;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(221, 244, 231, 0.9); /* Light Mint with transparency */
+  border-radius: 12px;
+  box-shadow: 0 8px 32px 0 rgba(18, 65, 112, 0.37);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.about-heading {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-top: -0.25rem; /* nudge heading up slightly */
+  margin-bottom: 1.5rem;
+  letter-spacing: 1.5px; /* slightly increased character spacing */
+  text-shadow: none;
+  color: #124170; /* Dark Blue */
+  font-family: "Lilita One", sans-serif;
+}
+
+.about-text {
+  font-size: 1.18rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  min-height: 200px;
+  text-align: left;
+  display: block;
+  text-shadow: none;
+  color: #26667F; /* Dark Teal */
+  font-family: "Nunito", sans-serif;
+}
+
+/* Highlight words styling - adjusted for dark background */
+.highlight-word {
+  background: #67C090; /* Medium Green */
+  color: #FFFFFF; /* White */
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-shadow: none;
+  box-shadow: 0 2px 4px rgba(103, 192, 144, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Red variant for Akash */
+.highlight-word-red {
+  background: #e74c3c; /* red */
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  box-shadow: 0 2px 4px rgba(231, 76, 60, 0.3);
+}
+
+.highlight-word:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 230, 168, 0.4);
+}
+
+/* Soft underline highlight for non-tech keywords */
+.soft-highlight {
+  position: relative;
+  font-weight: 700;
+  color: #124170; /* Dark Blue */
+}
+
+.soft-highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 4px;
+  background: rgba(103, 192, 144, 0.35);
+  border-radius: 2px;
+}
+
+.about-caret {
+  display: inline-block;
+  width: 3px;
+  height: 1.2em;
+  background: #67C090; /* Medium Green */
+  margin-left: 2px;
+  animation: blink-caret 0.75s step-end infinite;
+  vertical-align: middle;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.about-caret.hide {
+  opacity: 0;
+  animation: none;
+}
+
+@keyframes blink-caret {
+  from, to { opacity: 0 }
+  50% { opacity: 1 }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-section {
+    min-height: 400px;
+    padding: 60px 0 40px 0;
+  }
+  
+  .about-content {
+    padding: 0 1rem;
+  }
+  
+  .about-text {
+    min-height: 150px;
+    font-size: 1.1rem;
+  }
+  
+  .about-heading {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-text {
+    font-size: 1rem;
+  }
+
+  .highlight-word {
+    padding: 1px 4px;
+    font-size: 0.95em;
+  }
+}

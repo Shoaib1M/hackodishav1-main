@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+numpy
+scipy
+matplotlib
+tensorflow
+tensorflow_hub
+werkzeug
+gunicorn
